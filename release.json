@@ -1,11 +1,19 @@
 {
-  "version": "1.2.0",
-  "published": "2026-11-20T12:33:00Z",
-  "size": 85581962,
-  "sha256": "fec135b011befdd661d63a7bbfebb35b93edde526a019573dadc2eeff069163f",
-  "notes": "Items can now be put in a Group. Billing shows a Quick menu of the groups, so items that have no barcode can be added with a click.",
-  "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.2.0/CounterBilling-Setup.exe",
+  "version": "1.3.0",
+  "published": "2026-11-30T17:57:39Z",
+  "size": 79821344,
+  "sha256": "a647b83f06dd5481941aaca6540fb40d0f63fda69569195a46aba695f332fbf1",
+  "notes": "Find items by name while billing: type in the scan box and pick from the list. Bill Design now has tables, an editable body, a blank template and formulas in custom text.",
+  "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.3.0/CounterBilling-Setup.exe",
   "releases": [
+    {
+      "version": "1.3.0",
+      "published": "2026-11-30T17:57:39Z",
+      "size": 79821344,
+      "sha256": "a647b83f06dd5481941aaca6540fb40d0f63fda69569195a46aba695f332fbf1",
+      "notes": "Find items by name while billing: type in the scan box and pick from the list. Bill Design now has tables, an editable body, a blank template and formulas in custom text.",
+      "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.3.0/CounterBilling-Setup.exe"
+    },
     {
       "version": "1.2.0",
       "published": "2026-11-20T12:33:00Z",
@@ -13,14 +21,6 @@
       "sha256": "fec135b011befdd661d63a7bbfebb35b93edde526a019573dadc2eeff069163f",
       "notes": "Items can now be put in a Group. Billing shows a Quick menu of the groups, so items that have no barcode can be added with a click.",
       "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.2.0/CounterBilling-Setup.exe"
-    },
-    {
-      "version": "1.1.0",
-      "published": "2026-11-04T10:09:09Z",
-      "size": 90830397,
-      "sha256": "0e78eb794e5472ed5dc8816a11a02c25a398c268ba56bc5f1705559d1cd1fb66",
-      "notes": "Fixed the footer being cut off in the bill designer",
-      "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.1.0/CounterBilling.exe"
     }
   ]
 }
