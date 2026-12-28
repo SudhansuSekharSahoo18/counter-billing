@@ -90,6 +90,69 @@ h1 {
   font-size: 14px;
 }
 
+/* The home page's choice of app: one row per product, with its own download button. */
+.products {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.product {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+li.product + li.product {
+  margin-top: 12px;
+}
+
+.product-text {
+  flex: 1 1 300px;
+}
+
+.product h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.product p {
+  margin: 2px 0 0;
+}
+
+.product-for {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.product-for a {
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.product .details {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.product .download {
+  padding: 10px 26px;
+  font-size: 16px;
+}
+
+/* The link to the other product's page, under the download button. */
+.other-product {
+  margin: 16px 0 0;
+  font-size: 15px;
+}
+
 section {
   margin-bottom: 16px;
   padding: 20px 24px;
@@ -178,6 +241,14 @@ li.version + li.version {
 .version-download:focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 2px;
+}
+
+/* The home page lists each version's installers, one button per product. */
+.version-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
 }
 
 section .version-details {

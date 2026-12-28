@@ -27,10 +27,35 @@
       <img src="counterbilling_icon.png" alt="" width="72" height="72">
       <p class="badge">100% free · No subscription</p>
       <h1>Free billing software for your shop</h1>
-      <p class="tagline">Counter Billing makes GST bills, keeps your stock and khata, and shows your sales. On your Windows PC, without internet.</p>
-      <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/CounterBilling-Setup.exe">Download for Windows</a>
-      <p class="details" id="release-details" hidden></p>
-      <p class="requirements">Windows 10 or 11, 64-bit. Nothing else to install.</p>
+      <p class="tagline">Make GST bills, keep your stock and khata, and see your sales. On your Windows PC, without internet. Download the app made for your business:</p>
+      <!-- One installer per product. release.js fills in each one's version, date and size from release.json. -->
+      <ul class="products">
+        <li class="product" data-product="retail">
+          <div class="product-text">
+            <h2>Counter Billing</h2>
+            <p class="product-for">For shops: barcodes, stock, labels and khata.</p>
+            <p class="details" hidden></p>
+          </div>
+          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/CounterBilling-Setup.exe" aria-label="Download Counter Billing">Download</a>
+        </li>
+        <li class="product" data-product="medical">
+          <div class="product-text">
+            <h2>Medical Billing</h2>
+            <p class="product-for">For pharmacies: medicine batches and expiry dates. <a href="medical.html">More about Medical Billing</a></p>
+            <p class="details" hidden></p>
+          </div>
+          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/MedicalBilling-Setup.exe" aria-label="Download Medical Billing">Download</a>
+        </li>
+        <li class="product" data-product="restaurant">
+          <div class="product-text">
+            <h2>Restaurant Billing</h2>
+            <p class="product-for">For restaurants: tables, KOTs, takeaway and delivery. <a href="restaurant.html">More about Restaurant Billing</a></p>
+            <p class="details" hidden></p>
+          </div>
+          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/RestaurantBilling-Setup.exe" aria-label="Download Restaurant Billing">Download</a>
+        </li>
+      </ul>
+      <p class="requirements">Windows 10 or 11, 64-bit. Nothing else to install. Each app keeps its own data, so they can be installed on the same PC.</p>
     </header>
 
     <section>
@@ -57,9 +82,9 @@
     <section>
       <h2>Install</h2>
       <ol>
-        <li>Download <code>CounterBilling-Setup.exe</code> and double-click it. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
-        <li>Follow the steps and click <strong>Install</strong>. No administrator password is needed. Counter Billing is added to the Start menu, and you can add a shortcut on the Desktop.</li>
-        <li>Open <strong>Counter Billing</strong> from the Start menu. Choose <strong>Use this PC</strong>, then create your admin account and enter your shop details.</li>
+        <li>Download the app for your business (<code>CounterBilling-Setup.exe</code>, <code>MedicalBilling-Setup.exe</code> or <code>RestaurantBilling-Setup.exe</code>) and double-click it. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+        <li>Follow the steps and click <strong>Install</strong>. No administrator password is needed. The app is added to the Start menu, and you can add a shortcut on the Desktop.</li>
+        <li>Open the app from the Start menu. Choose <strong>Use this PC</strong>, then create your admin account and enter your shop details.</li>
       </ol>
     </section>
 
@@ -76,14 +101,14 @@
       <h2>Update to a new version</h2>
       <ol>
         <li>Open the <strong>Backup</strong> page in the app and click <strong>Back up now</strong>.</li>
-        <li>Close Counter Billing.</li>
-        <li>Download the new <code>CounterBilling-Setup.exe</code> and run it. It replaces the installed version.</li>
+        <li>Close the app.</li>
+        <li>Download the new installer for the same app and run it. It replaces the installed version.</li>
       </ol>
       <p>Your bills and stock are kept separately from the program, so they stay as they are. Always open Counter Billing from the Start menu, and delete any old <code>CounterBilling.exe</code> you downloaded earlier, so the old version is not opened by mistake. To remove the program, use <strong>Settings, Apps</strong>: your bills and stock are kept.</p>
     </section>
 
     <footer>
-      <p><a href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases">All versions</a> · <a href="https://www.youtube.com/watch?v=YPrFfJL0ong&amp;list=PLIMEwZWwFwQY" target="_blank" rel="noopener">YouTube tutorials</a> · <a href="privacy.html">Privacy policy</a> · <a href="contact.html">Contact us</a></p>
+      <p><a href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases">All versions</a> · <a href="https://www.youtube.com/watch?v=YPrFfJL0ong&amp;list=PLIMEwZWwFwQY" target="_blank" rel="noopener">YouTube tutorials</a> · <a href="medical.html">Medical Billing</a> · <a href="restaurant.html">Restaurant Billing</a> · <a href="privacy.html">Privacy policy</a> · <a href="contact.html">Contact us</a></p>
     </footer>
   </main>
   <script src="release.js"></script>
