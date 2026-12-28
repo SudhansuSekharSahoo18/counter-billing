@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="street" viewBox="0 0 200 120">
+    <circle cx="100" cy="64" r="55" fill="currentColor" opacity=".09"/>
+    <path d="M20 47h28m-23-5h14m111-13h26m-20-5h11M16 106h168" stroke="currentColor" opacity=".3" stroke-linecap="round" stroke-width="2.5"/>
+    <path d="M29 23v8m-4-4h8m139 27v8m-4-4h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <g stroke="#192c50" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="currentColor" d="M39 96C13 96 32 61 39 61s26 35 0 35Zm123 3c-22 0-6-29 0-29s22 29 0 29Z"/>
+      <path d="M39 81v25m123-19v19M29 106h144"/>
+    </g>
+  </symbol>
+  <symbol id="building" viewBox="0 0 200 120">
+    <use href="#street"/>
+    <rect x="53" y="39" width="94" height="65" fill="white"/>
+    <path fill="currentColor" opacity=".2" stroke="none" d="M55 48h90v23H55z"/>
+    <path fill="currentColor" d="M53 94h94v9H53z"/>
+    <path d="M63 67h39v20H63zM111 67h25v36h-25z" fill="#d6eeff"/>
+    <path d="m67 83 12-12m2 11 11-11m24 11 10-10" stroke="white" stroke-width="4"/>
+    <path d="M116 86v4M83 68v18"/>
+    <rect x="48" y="102" width="104" height="5" rx="2" fill="#fff"/>
+  </symbol>
+  <symbol id="retail" viewBox="0 0 200 120">
+    <g stroke="#192c50" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="white">
+      <use href="#building"/>
+      <rect x="54" y="20" width="92" height="12" rx="4" fill="currentColor"/>
+      <path d="M55 31h90l11 18v3a8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0v-3Z" fill="currentColor"/>
+      <path d="M68 31h13l-5 18v3a8 8 0 0 1-16 0v-3ZM94 31h12l2 18v3a8 8 0 0 1-16 0v-3ZM119 31h13l8 18v3a8 8 0 0 1-16 0v-3Z"/>
+      <path d="M45 49h110"/>
+    </g>
+  </symbol>
+  <symbol id="medical" viewBox="0 0 200 120">
+    <g stroke="#192c50" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="white">
+      <use href="#building"/>
+      <rect x="50" y="29" width="100" height="29" rx="4" fill="currentColor"/>
+      <path d="M58 38h12m60 0h12M58 46h12m60 0h12" stroke="white"/>
+      <circle cx="100" cy="34" r="24"/>
+      <path fill="currentColor" d="M95 19h10v10h10v10h-10v10H95V39H85V29h10Z"/>
+    </g>
+  </symbol>
+  <symbol id="restaurant" viewBox="0 0 200 120">
+    <g stroke="#192c50" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="white">
+      <use href="#building"/>
+      <path d="M53 48V34Q53 26 61 26H139Q147 26 147 34V48Z" fill="currentColor"/>
+      <rect x="47" y="47" width="106" height="11" rx="4" fill="currentColor"/>
+      <circle cx="100" cy="33" r="25"/>
+      <path d="M88 19v10a5 5 0 0 0 10 0V19m-5 0v28m17 0V19q-7 4-7 17h7" fill="currentColor"/>
+      <path d="M61 36h7m64 0h7" stroke="white"/>
+      <path d="M58 106l4-25h16l4 25m-4-25-4 25" fill="currentColor"/>
+      <path d="M66 89h5m-6 6h5" stroke="white" stroke-width="2"/>
+    </g>
+  </symbol>
+</svg>

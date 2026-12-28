@@ -15,10 +15,10 @@
     return;
   }
 
-  // Counter Billing's installer is at the top level of a release, as before the other products; theirs are under
+  // Retail Billing's installer is at the top level of a release, as before the other products; theirs are under
   // their key, or null in a release from before them.
   const PRODUCTS = [
-    { key: 'retail', name: 'Counter Billing' },
+    { key: 'retail', name: 'Retail Billing' },
     { key: 'medical', name: 'Medical Billing' },
     { key: 'restaurant', name: 'Restaurant Billing' },
   ];

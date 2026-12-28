@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Counter Billing: free billing software for shops</title>
-  <meta name="description" content="Free billing software for Windows. Make GST bills, scan barcodes, track stock and customer credit (khata), and see sales reports. No subscription, works without internet.">
+  <title>Counter Billing: billing software for shops, pharmacies and restaurants</title>
+  <meta name="description" content="Free billing software for Windows. Make GST bills, scan barcodes, track stock and customer credit (khata), and see sales reports. Start free and work offline.">
   <link rel="canonical" href="https://counterbilling.com/">
   <link rel="icon" href="counterbilling_icon.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Counter Billing",
+    "name": "Retail Billing",
     "description": "Free billing software for retail shops: GST bills, barcodes, stock, customer credit and sales reports.",
     "url": "https://counterbilling.com/",
     "applicationCategory": "BusinessApplication",
@@ -22,42 +23,105 @@
   </script>
 </head>
 <body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="./">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#2459ed"/>
+          <path d="M10 8h16v20l-4-3-4 3-4-3-4 3Z" fill="white"/>
+          <path d="M14 13h8m-8 5h5" stroke="#2459ed" stroke-width="2.3" stroke-linecap="round"/>
+        </svg>
+        Counter Billing
+      </a>
+      <a href="#apps">Apps</a>
+      <a href="#plans" id="compare" hidden>Compare plans</a>
+      <a href="#tutorials">Tutorials</a>
+      <a class="contact" href="contact.html">Contact us <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
   <main>
-    <header class="hero">
-      <img src="counterbilling_icon.png" alt="" width="72" height="72">
-      <p class="badge">100% free · No subscription</p>
-      <h1>Free billing software for your shop</h1>
-      <p class="tagline">Make GST bills, keep your stock and khata, and see your sales. On your Windows PC, without internet. Download the app made for your business:</p>
-      <!-- One installer per product. release.js fills in each one's version, date and size from release.json. -->
-      <ul class="products">
-        <li class="product" data-product="retail">
-          <div class="product-text">
-            <h2>Counter Billing</h2>
-            <p class="product-for">For shops: barcodes, stock, labels and khata.</p>
-            <p class="details" hidden></p>
-          </div>
-          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/CounterBilling-Setup.exe" aria-label="Download Counter Billing">Download</a>
-        </li>
-        <li class="product" data-product="medical">
-          <div class="product-text">
-            <h2>Medical Billing</h2>
-            <p class="product-for">For pharmacies: medicine batches and expiry dates. <a href="medical.html">More about Medical Billing</a></p>
-            <p class="details" hidden></p>
-          </div>
-          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/MedicalBilling-Setup.exe" aria-label="Download Medical Billing">Download</a>
-        </li>
-        <li class="product" data-product="restaurant">
-          <div class="product-text">
-            <h2>Restaurant Billing</h2>
-            <p class="product-for">For restaurants: tables, KOTs, takeaway and delivery. <a href="restaurant.html">More about Restaurant Billing</a></p>
-            <p class="details" hidden></p>
-          </div>
-          <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/RestaurantBilling-Setup.exe" aria-label="Download Restaurant Billing">Download</a>
-        </li>
-      </ul>
-      <p class="requirements">Windows 10 or 11, 64-bit. Nothing else to install. Each app keeps its own data, so they can be installed on the same PC.</p>
-    </header>
-
+    <div class="intro" id="apps">
+      <h1>Simple billing for <span>every business</span></h1>
+      <p>Choose your Windows app to create GST bills, track sales and work offline.</p>
+    </div>
+    <ul class="products">
+      <li class="product" data-product="retail">
+        <svg class="shop" aria-hidden="true" viewBox="0 0 200 120"><use href="shops.svg#retail"/></svg>
+        <h2>Retail Billing</h2>
+        <p>For retail shops &amp; supermarkets</p>
+        <ul class="benefits">
+          <li>Barcode scanning and labels</li>
+          <li>Stock tracking and low-stock alerts</li>
+          <li>Customer credit (khata)</li>
+        </ul>
+        <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/CounterBilling-Setup.exe" aria-label="Download Retail Billing Free">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+          </svg>
+          <span>Download free</span>
+        </a>
+        <p class="details" hidden></p>
+      </li>
+      <li class="product" data-product="medical">
+        <svg class="shop" aria-hidden="true" viewBox="0 0 200 120"><use href="shops.svg#medical"/></svg>
+        <h2>Medical Billing</h2>
+        <p>For pharmacies &amp; medical stores</p>
+        <ul class="benefits">
+          <li>Medicine inventory</li>
+          <li>Batch and expiry tracking</li>
+          <li>Barcode checkout and GST bills</li>
+        </ul>
+        <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/MedicalBilling-Setup.exe" aria-label="Download Medical Billing Free">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+          </svg>
+          <span>Download free</span>
+        </a>
+        <p class="details" hidden></p>
+      </li>
+      <li class="product" data-product="restaurant">
+        <svg class="shop" aria-hidden="true" viewBox="0 0 200 120"><use href="shops.svg#restaurant"/></svg>
+        <h2>Restaurant Billing</h2>
+        <p>For restaurants &amp; cafés</p>
+        <ul class="benefits">
+          <li>Table and order management</li>
+          <li>Kitchen order tickets (KOTs)</li>
+          <li>Takeaway and delivery billing</li>
+        </ul>
+        <a class="download" href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases/latest/download/RestaurantBilling-Setup.exe" aria-label="Download Restaurant Billing Free">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+          </svg>
+          <span>Download free</span>
+        </a>
+        <p class="details" hidden></p>
+      </li>
+    </ul>
+    <p class="system">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M0 0h7.5v7.5H0zm8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zm8.5 0H16V16H8.5z"/>
+      </svg>
+      Windows 10 or 11 (64-bit) <span>·</span> <a href="#install">Installation guide</a>
+    </p>
+    <template id="options">
+      <div class="options" role="group">
+        <button aria-pressed="true">Free</button>
+        <button aria-pressed="false">Basic</button>
+        <button aria-pressed="false">Pro</button>
+      </div>
+    </template>
+    <dialog id="plans" aria-labelledby="plan-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="plan-title">Compare plans</h2>
+      <p>All three apps use the same plan options. Each app keeps its data separate on your PC.</p>
+      <h3>Free</h3>
+      <p>Unlimited bills on one PC, two sign-in accounts, one saved bill design and local backups.</p>
+      <h3>Basic</h3>
+      <p>Features and pricing are unconfirmed. Select Basic on your app to ask about availability on WhatsApp.</p>
+      <h3>Pro</h3>
+      <p>Everything in Free, plus billing on multiple PCs, more accounts and bill designs, and the option to remove branding from bills. Request pricing on WhatsApp and activate Pro in Settings.</p>
+    </dialog>
+    <div class="guide">
     <section>
       <h2>Everything a shop counter needs, free</h2>
       <ul class="features">
@@ -79,10 +143,10 @@
       <ul class="versions" id="version-list"></ul>
     </section>
 
-    <section>
+    <section id="install">
       <h2>Install</h2>
       <ol>
-        <li>Download the app for your business (<code>CounterBilling-Setup.exe</code>, <code>MedicalBilling-Setup.exe</code> or <code>RestaurantBilling-Setup.exe</code>) and double-click it. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+        <li>Download the app for your business (<code>CounterBilling-Setup.exe</code> for Retail Billing, <code>MedicalBilling-Setup.exe</code> or <code>RestaurantBilling-Setup.exe</code>) and double-click it. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
         <li>Follow the steps and click <strong>Install</strong>. No administrator password is needed. The app is added to the Start menu, and you can add a shortcut on the Desktop.</li>
         <li>Open the app from the Start menu. Choose <strong>Use this PC</strong>, then create your admin account and enter your shop details.</li>
       </ol>
@@ -104,13 +168,15 @@
         <li>Close the app.</li>
         <li>Download the new installer for the same app and run it. It replaces the installed version.</li>
       </ol>
-      <p>Your bills and stock are kept separately from the program, so they stay as they are. Always open Counter Billing from the Start menu, and delete any old <code>CounterBilling.exe</code> you downloaded earlier, so the old version is not opened by mistake. To remove the program, use <strong>Settings, Apps</strong>: your bills and stock are kept.</p>
+      <p>Your bills and stock are kept separately from the program, so they stay as they are. Always open your app from the Start menu, and delete any old <code>CounterBilling.exe</code> you downloaded earlier, so the old version is not opened by mistake. To remove the program, use <strong>Settings, Apps</strong>: your bills and stock are kept.</p>
     </section>
 
+    </div>
     <footer>
       <p><a href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases">All versions</a> · <a href="https://www.youtube.com/watch?v=YPrFfJL0ong&amp;list=PLIMEwZWwFwQY" target="_blank" rel="noopener">YouTube tutorials</a> · <a href="medical.html">Medical Billing</a> · <a href="restaurant.html">Restaurant Billing</a> · <a href="privacy.html">Privacy policy</a> · <a href="contact.html">Contact us</a></p>
     </footer>
   </main>
+  <script src="plans.js"></script>
   <script src="release.js"></script>
 </body>
 </html>
