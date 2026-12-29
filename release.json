@@ -4,7 +4,7 @@
   "size": 80084357,
   "sha256": "d3d3f2af34232f03fc0f46f669ce4b7099bb86772b7e2ff203c2fef011e5548e",
   "notes": "New: Restaurant Billing (tables, KOTs, kitchen display, captain app, takeaway and delivery) and Medical Billing (batches, expiry dates, prescriptions and drug schedules). Also new: offers, loyalty and AI purchase drafts.",
-  "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.4.0/CounterBilling-Setup.exe",
+  "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.4.0/RetailBilling-Setup.exe",
   "medical": {
     "size": 80084467,
     "sha256": "daf31c94808407cde68936079c87639c3370079be8c10bad36d81e511eab3cd9",
@@ -22,7 +22,7 @@
       "size": 80084357,
       "sha256": "d3d3f2af34232f03fc0f46f669ce4b7099bb86772b7e2ff203c2fef011e5548e",
       "notes": "New: Restaurant Billing (tables, KOTs, kitchen display, captain app, takeaway and delivery) and Medical Billing (batches, expiry dates, prescriptions and drug schedules). Also new: offers, loyalty and AI purchase drafts.",
-      "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.4.0/CounterBilling-Setup.exe",
+      "url": "https://github.com/SudhansuSekharSahoo18/counter-billing/releases/download/v1.4.0/RetailBilling-Setup.exe",
       "medical": {
         "size": 80084467,
         "sha256": "daf31c94808407cde68936079c87639c3370079be8c10bad36d81e511eab3cd9",
