@@ -3,7 +3,7 @@
 // can't be read.
 //
 // The home page offers the three products, each in its own card (<li class="product" data-product="...">), and lists
-// every installer of each version. A product's own page (<body data-product="restaurant"> or "medical") shows only
+// every installer of each version. A product's own page (<body data-product="retail">, "medical" or "restaurant") shows only
 // its installer, and leaves out releases without it.
 (async () => {
   let release;
@@ -85,7 +85,7 @@
 
   const list = document.getElementById('version-list');
 
-  if (pageProduct === 'restaurant' || pageProduct === 'medical') {
+  if (pageProduct) {
     const releases = all.map(r => installerOf(r, pageProduct)).filter(Boolean);
     if (!releases.length) return;
     const latestDetails = document.getElementById('release-details');
