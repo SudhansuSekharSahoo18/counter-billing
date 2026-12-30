@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy: Counter Billing</title>
-  <meta name="description" content="Privacy policy of Counter Billing, the free billing software for shops. Your bills, stock and customer details stay on your own PC.">
+  <meta name="description" content="Privacy policy of Counter Billing, the free billing software for shops. Your bills, stock and customer details stay on your own device unless you use an optional online feature.">
   <link rel="canonical" href="https://counterbilling.com/privacy.html">
   <link rel="icon" href="counterbilling_icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -14,12 +14,12 @@
     <header class="hero">
       <a href="./"><img src="counterbilling_icon.png" alt="Counter Billing home" width="72" height="72"></a>
       <h1>Privacy Policy</h1>
-      <p class="tagline">Last updated: 17 December 2026</p>
+      <p class="tagline">Last updated: 29 December 2026</p>
     </header>
 
     <section>
-      <p>Counter Billing, and Restaurant Billing, its edition for restaurants, ("the app") are billing and point-of-sale software for retail shops and restaurants. This policy explains what information the app and this website handle, and how.</p>
-      <p><strong>In short: your bills, stock and customer details stay on your own computer. We do not collect, receive, store or sell them.</strong></p>
+      <p>Counter Billing's apps, Retail Billing, Restaurant Billing and Medical Billing ("the app"), are billing and point-of-sale software for shops, restaurants and pharmacies, on Windows PCs and Android phones. This policy explains what information the app and this website handle, and how.</p>
+      <p><strong>In short: your bills, stock and customer details stay on your own devices, unless you choose to use an optional online feature that sends them. Section 3 lists each one and what it sends. We do not sell your information.</strong></p>
     </section>
 
     <section>
@@ -30,44 +30,73 @@
         <li><strong>Stock and items:</strong> item names, prices, HSN codes, tax rates and stock quantities.</li>
         <li><strong>Bills and sales:</strong> bills, payments, purchases and sales reports.</li>
         <li><strong>Customer details you choose to enter:</strong> name, mobile number, address, GSTIN and credit (khata) balance.</li>
-        <li><strong>App user accounts:</strong> user names and passwords for signing in to the app.</li>
-        <li><strong>App settings:</strong> the label printer you chose, and a shared server address if you entered one.</li>
+        <li><strong>Prescription details (Medical Billing):</strong> patient name, doctor name and prescription number on bills that need them.</li>
+        <li><strong>Bookings and orders (Restaurant Billing):</strong> guest names, phone numbers and delivery addresses.</li>
+        <li><strong>App user accounts:</strong> user names, phone numbers, passwords (stored in a protected form that can't be read back) and the owner's email address.</li>
+        <li><strong>App settings:</strong> the label printer you chose, a shared server address if you entered one, and any AI provider key you saved (encrypted).</li>
       </ul>
-      <p>All of this is stored only on your device, in a local database in <code>%LOCALAPPDATA%\CounterBilling\</code> (Restaurant Billing: <code>%LOCALAPPDATA%\RestaurantBilling\</code>), together with automatic daily backups and error logs. If you choose <strong>Connect to a shared server</strong>, it is stored on the server computer that you or your business runs.</p>
+      <p>The app stores this on your own device, together with automatic daily backups and error logs. On a PC it is in <code>%LOCALAPPDATA%\CounterBilling\</code> (Medical Billing: <code>%LOCALAPPDATA%\MedicalBilling\</code>, Restaurant Billing: <code>%LOCALAPPDATA%\RestaurantBilling\</code>), or in the app's own Windows folder if you installed it from the Microsoft Store. On a phone it is in the app's private storage. If you connect to a shared server or to the shop's PC, it is stored on that computer, which you or your business runs.</p>
     </section>
 
     <section>
-      <h2>2. Information we collect</h2>
-      <p>None of the information above is ever sent to us or to anyone else. The app contains no analytics, advertising or tracking, and it does not collect your location, contacts, device identifiers or usage statistics.</p>
+      <h2>2. Information we receive</h2>
+      <p>We do not receive your bills, stock or customer details when you use the app for billing. We receive information only in these cases:</p>
+      <ul class="features">
+        <li><strong>You sign in with Google, reset your password by email or use a cloud subscription:</strong> the account, shop and PC details described in section 3.</li>
+        <li><strong>You turn on cloud backups:</strong> encrypted copies of your data, which we can't read without your recovery key.</li>
+        <li><strong>You contact us:</strong> what you write, and your email address or phone number. Please don't send us patient records or your customers' details.</li>
+      </ul>
+      <p>We have not added advertising or usage tracking to the app, and we do not collect your location or contacts. The phone app's barcode scanner, made by Google, sends Google some technical information (see section 3).</p>
     </section>
 
     <section>
       <h2>3. When the app uses the internet</h2>
+      <p>Billing works without the internet. Like any web request, each of these also reveals your IP address to the service it contacts.</p>
+      <p><strong>By itself</strong></p>
       <ul class="features">
-        <li><strong>New version check.</strong> When someone signs in, and every 6 hours while the app is open, the app downloads <code>https://counterbilling.com/release.json</code> to see whether a newer version is available. This request sends none of your data. Like any web request, it reveals your computer's IP address to the website's host, GitHub (see section 6). Without internet, the app works normally and simply shows no notice.</li>
-        <li><strong>Your own network.</strong> By default the app's built-in server only accepts connections from the same PC. If you turn on sharing, or connect to a shared server, data travels only between your own computers on your local network.</li>
+        <li><strong>New version check (Windows, not the Microsoft Store version).</strong> When someone signs in, and every 6 hours while the app is open, the app downloads <code>https://counterbilling.com/release.json</code> from GitHub to see whether a newer version is available. This sends none of your data.</li>
+        <li><strong>Barcode scanner (phone app).</strong> Barcodes are read on the phone. The camera pictures are not saved or sent. The scanner is Google's ML Kit, which sends Google technical information such as the phone's model and Android version, the app's name and version, an identifier for the installation, and how well scanning performed. See <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit terms and privacy</a>.</li>
+      </ul>
+      <p><strong>Only if you use them</strong> (some may not be available in your version)</p>
+      <ul class="features">
+        <li><strong>Scan bill (AI bill scanning).</strong> When you scan a supplier's bill, the full picture is sent to the AI service set up in the app, OpenAI or Google Gemini, to read its details. If the first can't read it and both are set up, it is also sent to the other. It normally uses your own key, so your agreement with that service decides how it uses and keeps the picture. With a free Gemini key, Google may use what you send to improve its products, and people may review it. Don't scan anything with patient or customer details. You can always enter purchases by hand. See the <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI Privacy Policy</a> and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a>.</li>
+        <li><strong>Sign in with Google.</strong> Google confirms who you are to our cloud service, which is hosted by Supabase. It receives your email address and basic Google profile, such as your name and picture. When you link your shop, it also stores the shop's name, an ID for the shop and the date. It never receives your Google password or your billing password.</li>
+        <li><strong>Forgot password by email.</strong> If the email address you enter belongs to the shop's owner, it is sent to Supabase, which emails you a link and may create an account for that address.</li>
+        <li><strong>Encrypted cloud backups.</strong> When you turn these on, the app uploads a full copy of your data to Supabase about once a day, and whenever you ask. This includes customer details and, in Medical Billing, prescription details. The copy is encrypted on your own device first, with a recovery key that is not sent to us. We and Supabase can see its size, its date and which account and shop it belongs to, but not what is in it. If you lose the recovery key, we can't recover the backup.</li>
+        <li><strong>Cloud subscription.</strong> When you activate Pro this way, Supabase stores your shop's plan, the name you give the PC, a random ID for that installation and when it last checked. The app then checks the plan about every 6 hours. We can see these details with your shop's name and email address, so we can manage your plan.</li>
+        <li><strong>Buy Pro on WhatsApp.</strong> The link opens WhatsApp with a message containing the product, your shop's name and, if you entered it, your GSTIN. We receive it only if you send it. See the <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp Privacy Policy</a>.</li>
+        <li><strong>Sharing files from the phone app.</strong> When you share a bill, report or backup, it goes to the app you choose, such as WhatsApp or Google Drive.</li>
         <li><strong>Links you click.</strong> The app opens the download page when you click <strong>Download</strong> on a new version notice. If the Microsoft Edge WebView2 Runtime is missing, the app may open Microsoft's download page.</li>
       </ul>
+      <p>See also the <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+      <p><strong>Your own network.</strong> By default the app's built-in server only accepts connections from the same device. If you turn on sharing, or connect to a shared server or the shop's PC, data travels between your own devices and that computer.</p>
     </section>
 
     <section>
       <h2>4. Data security and backups</h2>
-      <p>Your data is protected by the security of your computer and your Windows account. The app backs up its database every day, and you can choose where backups are saved on the <strong>Backup</strong> page. You are responsible for keeping your computer, backups and app passwords safe.</p>
+      <p>Your data is protected by the security of your computer or phone and its accounts. The app backs up its database every day, and you can choose where backups are saved on the <strong>Backup</strong> page. You are responsible for keeping your devices, backups, app passwords and cloud backup recovery key safe. Backups on your own device are not encrypted, so keep that folder private.</p>
     </section>
 
     <section>
       <h2>5. Keeping and deleting your data</h2>
-      <p>You control your data completely. You can change or delete records in the app. Uninstalling the app keeps your bills and stock in case you reinstall it. To delete everything, uninstall the app, then delete the folder <code>%LOCALAPPDATA%\CounterBilling\</code> (or <code>%LOCALAPPDATA%\RestaurantBilling\</code>) and any backup folder you chose.</p>
+      <ul class="features">
+        <li><strong>In the app:</strong> you can change or delete many records in the app.</li>
+        <li><strong>Windows, downloaded from this website:</strong> uninstalling keeps your bills and stock in case you reinstall. To delete everything, uninstall the app, then delete its folder named in section 1 and any backup folder you chose. If you used cloud backups or a cloud subscription, their saved keys are in <code>%LOCALAPPDATA%\CounterBilling\</code> for all three apps.</li>
+        <li><strong>Microsoft Store and phone apps:</strong> uninstalling deletes the data stored in the app. Save a backup somewhere else first.</li>
+        <li><strong>Cloud backups:</strong> the app deletes older daily copies by itself and keeps a few recent daily, weekly and monthly ones. Copies you make yourself are kept. Turning cloud backups off stops new copies but does not delete the ones already uploaded.</li>
+        <li><strong>Cloud account, shop, subscription and backups:</strong> to have them deleted, email us from the linked address (see section 9).</li>
+      </ul>
     </section>
 
     <section>
       <h2>6. This website and other services</h2>
       <ul class="features">
         <li><strong>Hosting:</strong> this website, <code>release.json</code> and the installer downloads are hosted on GitHub. GitHub may log your IP address when you visit or download. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>
+        <li><strong>Visit counts:</strong> this website uses Cloudflare Web Analytics to count visits. When you open a page, your browser sends Cloudflare the page's address, the website you came from and how fast the page loaded. Like any web request, this reveals your IP address to Cloudflare, which says it discards the address and does not store it. It uses no cookies and stores nothing in your browser. See the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</li>
         <li><strong>Tutorial videos:</strong> the home page embeds our YouTube playlist using YouTube's privacy-enhanced mode (youtube-nocookie.com). YouTube may collect information when you play a video. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
         <li><strong>Microsoft Store:</strong> if you install the app from the Microsoft Store, Microsoft handles that download. See the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>.</li>
       </ul>
-      <p>This website uses no cookies, analytics or advertising of its own.</p>
+      <p>This website sets no cookies of its own and shows no advertising. The visit counts are for this website only: they are not part of the app.</p>
     </section>
 
     <section>
@@ -89,5 +118,6 @@
       <p><a href="./">Counter Billing home</a> · <a href="https://github.com/SudhansuSekharSahoo18/counter-billing/releases">All versions</a> · <a href="contact.html">Contact us</a></p>
     </footer>
   </main>
+  <script src="analytics.js"></script>
 </body>
 </html>
